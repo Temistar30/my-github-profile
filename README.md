@@ -1,7 +1,7 @@
 ## 👏 Hi, I'm *Temiloluwa Fagbola*
-##  University of Texas at San Antonio- Student
+##  
+University of Texas at San Antonio- Student
 ## Double Major in Information systems and Technology & Cybersecurity 
-_Share some information about yourself, including your class, major, jobs, and extra-curriculars._
 ## ⚒️ Skills
 ![Linux](https://img.shields.io/badge/Linux-FCC624?logo=linux&logoColor=black)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
