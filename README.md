@@ -13,6 +13,5 @@ _Share some information about yourself, including your class, major, jobs, and e
 ## 🔗 Links
 [![GitHub](https://img.shields.io/badge/GitHub-100000?logo=github&logoColor=white)]([https://github.com/<your-Temistar30)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?logo=linkedin&logoColor=white)]
-([https://www.linkedin.com/in/temiloluwa-fagbola)]
 
 _" We will fail when we fail to try."_
